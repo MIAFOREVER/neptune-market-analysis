@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neptune Market Analysis"
+  short_description: "Emit chart-ready crypto analysis artifacts"
+  default_prompt: "Use $neptune-market-analysis to scan crypto relative strength versus BTC."
